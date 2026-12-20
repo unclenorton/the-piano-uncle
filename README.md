@@ -1,8 +1,9 @@
 # The Piano Uncle
 
-<img width="1402" height="962" alt="Screenshot 2026-12-18 at 1 51 24 AM" src="https://github.com/user-attachments/assets/2814be2c-adf4-4d44-9ffd-69924d01b6fa" />
+<img width="1402" height="962" alt="Music library" src="docs/screenshots/library.png" />
 
 An offline practice app for macOS built with Electron, React, Bun and TypeScript 7.
+Screenshots show an earlier version of the app.
 The [implementation plan](PLAN.md) describes the product and its offline practice engine.
 
 ## License
@@ -14,7 +15,7 @@ below, [score sources](src/scores/README.md) and the in-app credits.
 
 ## Guided Learning
 
-<img width="1402" height="962" alt="Screenshot 2026-12-18 at 1 51 27 AM" src="https://github.com/user-attachments/assets/8e3ee4ad-b10a-4448-aa37-0c85a540ac84" />
+<img width="1402" height="962" alt="Guided learning dashboard" src="docs/screenshots/guided-learning.png" />
 
 Choose **Guided Learning** in the sidebar to explore 32 lessons. Follow the
 numbered path across four stages, or open any topic. Each lesson includes an
@@ -69,7 +70,7 @@ Removing a library import also removes its saved guidance.
 
 |Falling keys|Sheet music|
 |--|--|
-|<img width="1402" height="962" alt="Screenshot 2026-12-18 at 1 53 21 AM" src="https://github.com/user-attachments/assets/395a740a-b7e4-4e0e-b590-dc9ef4a13fea" />|<img width="1402" height="962" alt="Screenshot 2026-12-18 at 1 53 26 AM" src="https://github.com/user-attachments/assets/81598f11-a4c1-44fd-b134-336695880f38" />|
+|<img width="1402" height="962" alt="Falling keys practice view" src="docs/screenshots/falling-keys.png" />|<img width="1402" height="962" alt="Sheet music practice view" src="docs/screenshots/sheet-music.png" />|
 
 Choose **Start practice** to try Ode to Joy. Play the demo in Listen, switch to
 Learn to work through a passage, or select Perform to practice in time. Click
