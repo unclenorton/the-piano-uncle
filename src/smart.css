@@ -1,0 +1,124 @@
+.importActions,
+.smartHead,
+.digitRow {
+  display: flex;
+  align-items: center;
+}
+.importActions .primary {
+  border-radius: 9px 0 0 9px;
+}
+.importActions details {
+  position: relative;
+}
+.importActions summary {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  height: 39px;
+  width: 35px;
+  color: white;
+  background: var(--green);
+  border-left: 1px solid #ffffff40;
+  border-radius: 0 9px 9px 0;
+}
+.importActions summary:hover {
+  background: #326859;
+}
+.importActions details button {
+  position: absolute;
+  right: 0;
+  top: 44px;
+  z-index: 3;
+  box-shadow: 0 6px 24px #203c3021;
+}
+.smart {
+  height: 100vh;
+  overflow: auto;
+  padding: 0 4vw 48px;
+}
+.smartHead,
+.smartBody {
+  max-width: 1150px;
+  margin: auto;
+}
+.smartHead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  gap: 12px;
+  padding: 45px 0 18px;
+  background: #fbfaf7;
+  border-bottom: 1px solid var(--line);
+}
+.smartHead h2 {
+  margin-top: 4px;
+}
+.smartBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(315px, 33%);
+  gap: 18px;
+  align-items: start;
+}
+.smartSide {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.smart p,
+.smart small {
+  color: #596961;
+  line-height: 1.5;
+}
+.smart small {
+  margin-top: 8px;
+}
+.smart textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 74px;
+  background: #f8f8f3;
+  padding: 10px 12px;
+  border: 1px solid #e1e4d8;
+  border-radius: 8px;
+  line-height: 1.5;
+}
+.smart .restoreHint {
+  color: var(--green);
+  font-size: 13px;
+}
+.smart [role='alert'] {
+  color: #964b31;
+  margin: 15px auto;
+}
+.smart .digitRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 85px 25px;
+  gap: 14px;
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.digitRow.sounding {
+  background: #e4efe8;
+}
+.digitRow select {
+  height: 32px;
+}
+.smart .session {
+  padding-block: 10px;
+}
+.smart .session small {
+  margin-top: 2px;
+}
+.smart .light {
+  padding-inline: 12px;
+}
+.smart .studyCard {
+  padding-inline: 20px;
+}
+.settings .aiForm input {
+  width: 60%;
+  cursor: text;
+}
+.aiForm input::placeholder {
+  color: #777d75;
+}

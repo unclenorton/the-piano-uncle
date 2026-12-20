@@ -1,0 +1,136 @@
+.learning p {
+  margin-top: 8px;
+  color: #626d65;
+  line-height: 1.6;
+}
+.courseGrid {
+  display: grid;
+  grid-template-columns: 1.04fr repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  align-items: stretch;
+}
+.courseGrid .caption {
+  align-self: end;
+  letter-spacing: 1px;
+}
+.courseGrid button,
+.studyCard {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fffefa;
+}
+.courseGrid button {
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.35;
+  padding: 12px;
+  font-weight: 520;
+}
+.courseGrid button span {
+  display: block;
+  margin-bottom: 6px;
+  color: #81877e;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.courseGrid .topic {
+  align-self: center;
+}
+.topic progress {
+  appearance: none;
+  width: 75%;
+  height: 5px;
+  accent-color: var(--green);
+}
+.topic progress::-webkit-progress-bar {
+  background: #e5e6de;
+  border-radius: 5px;
+}
+.topic progress::-webkit-progress-value {
+  background: #608b71;
+  border-radius: 5px;
+}
+.courseGrid button.done,
+.learning .rightAnswer {
+  background: #e3efe5;
+  color: var(--green);
+}
+.courseGrid button.next,
+.courseGrid button:hover {
+  border-color: #568573;
+  background: #f3f7ef;
+  color: var(--green);
+}
+.learning .wrongAnswer {
+  background: #fae8de;
+  color: #964b31;
+}
+.studyCard {
+  margin-top: 16px;
+  padding: 22px 24px;
+}
+.suggested {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.suggested strong {
+  display: block;
+  margin-top: 5px;
+}
+.studyCard .caption {
+  color: var(--green);
+}
+.learning .lessonText {
+  max-width: 76ch;
+  font-size: 16px;
+}
+.illustration svg {
+  height: 112px;
+  width: 100%;
+  stroke-width: 1;
+}
+.illustration span {
+  padding: 5px 9px;
+  font-size: 12px;
+  border-radius: 6px;
+  background: #f4f2eb;
+}
+.illustration .lit {
+  background: #ffdbaf;
+}
+.earPrompt {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+  background: var(--green);
+  color: white;
+  padding: 32px;
+  border-radius: 9px;
+}
+.earPrompt svg {
+  width: 32px;
+  height: 32px;
+}
+.studyScore {
+  background: #fcf9ee;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.studyScore .cursor {
+  position: absolute;
+  height: 240px;
+  top: 35px;
+  background: #c77948;
+  width: 2px;
+}
+@media (max-width: 1130px) {
+  .courseGrid {
+    gap: 7px;
+  }
+  .courseGrid button {
+    padding: 9px;
+  }
+}

@@ -1,0 +1,22 @@
+name: Mac app
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      - run: bun install --frozen-lockfile
+      - run: bun run test
+      - run: bun run package
+      - name: Exercise the packaged app
+        run: |
+          export PACKAGED="$PWD/out/The Piano Uncle-darwin-$(uname -m)/The Piano Uncle.app/Contents/MacOS/The Piano Uncle"
+          bun run test:e2e
